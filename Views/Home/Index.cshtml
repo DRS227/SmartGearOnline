@@ -1,0 +1,34 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Welcome to SmartGear Online</h1>
+        <p>Your one‑stop shop for quality sports gear</p>
+    </div>
+</section>
+<section class="product-gallery">
+    <h2>Discover Our New Arrivals</h2>
+    <p>Gear that works as hard as you do. Shop the latest for your favorite sport.</p>
+
+    <div class="flex-gallery">
+        <div class="card">
+            <img src="~/images/ball.jpg" alt="Sports Ball">
+            <h3>Sports Ball</h3>
+            <a asp-controller="Product" asp-action="Index" class="btn-primary">Shop Now</a>
+        </div>
+
+        <div class="card">
+            <img src="~/images/shoes.jpg" alt="Running Shoes">
+            <h3>Running Shoes</h3>
+            <a asp-controller="Product" asp-action="Index" class="btn-primary">Shop Now</a>
+        </div>
+
+        <div class="card">
+            <img src="~/images/tshirt.jpg" alt="Sports T‑Shirt">
+            <h3>Sports T‑Shirt</h3>
+            <a asp-controller="Product" asp-action="Index" class="btn-primary">Shop Now</a>
+        </div>
+    </div>
+</section>

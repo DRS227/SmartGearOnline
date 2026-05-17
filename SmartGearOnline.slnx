@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../SmartGearOnline.Tests/SmartGearOnline.Tests.fsproj" Id="bee9bf64-4ecd-45f0-b1ec-e488442c03b4" />
+  <Project Path="../SmartGearOnlineAPI/SmartGearOnlineAPI.csproj" Id="06e985c6-899a-4ae5-9f35-cf805b90ada4" />
+  <Project Path="SmartGearOnline.csproj" />
+</Solution>

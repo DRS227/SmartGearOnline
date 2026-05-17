@@ -1,0 +1,59 @@
+﻿@model SmartGearOnline.Models.Product
+@{
+    ViewData["Title"] = "Edit Product";
+}
+
+<h2>Edit Product</h2>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="form-group">
+        <label asp-for="Name"></label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Price"></label>
+        <input asp-for="Price" class="form-control" />
+        <span asp-validation-for="Price" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="CategoryId">Category</label>
+        <select asp-for="CategoryId" asp-items="ViewBag.Categories" class="form-control"></select>
+        <span asp-validation-for="CategoryId" class="text-danger"></span>
+    </div>
+           <div class="form-group">
+        <label asp-for="TeamName"></label>
+        <input asp-for="TeamName" class="form-control" />
+        <span asp-validation-for="TeamName" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="TeamLogoUrl">Team Logo (URL)</label>
+        <input asp-for="TeamLogoUrl" class="form-control" />
+        <span asp-validation-for="TeamLogoUrl" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="PrimaryColor">Primary Color</label>
+        <input asp-for="PrimaryColor" type="color" class="form-control" />
+        <span asp-validation-for="PrimaryColor" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="SecondaryColor">Secondary Color</label>
+        <input asp-for="SecondaryColor" type="color" class="form-control" />
+        <span asp-validation-for="SecondaryColor" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save Changes</button>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
